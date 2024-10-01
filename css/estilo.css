@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.jogando {
+    background-image: url('../img/1683028.jpg');
+}
+
+.carregandu {
+    background-image: url('../img/Quiz.png');
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.telaDeCarregamento {
+    display: inline-block;
+    justify-content: center;
+    margin: auto auto;
+    margin-top: 15%;
+    transition: ease-in-out 2s;
+}
+
+.telaDeCarregamento img {
+    width: 200px;
+}
+
+.mostrar {
+    display: block;
+}
+
+.ajudas {
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.ajudas button {
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.tirar {
+    display: none;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 50px;
+    color: white;
+    text-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+
+#segundosParaResponder {
+    text-align: start;
+    margin-left: 100px;
+    font-size: 50px;
+    font-weight: 900;
+    color: white;
+    text-shadow: 2px 2px 2px rgb(0, 0, 0);
+}
+
+button {
+    display: block;
+    width: 500px;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+}
+
+.resposta {
+    margin: auto auto;
+    margin-bottom: 1%;
+    cursor: pointer;
+}
+
+.resposta:hover {
+    background: yellow;
+}
+
+.resposta.selecionada {
+    background: #c9c9f6;
+}
+
+#confirm {
+    margin: auto auto;
+    background: #11b411;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#confirm:hover {
+    background: green;
+}
+
+.errada {
+    background: red;
+    color: white;
+}
+
+.correta {
+    background: green;
+    color: white;
+    animation: piscaCerto 0.5s infinite;
+}
+
+@keyframes piscaCerto {
+
+    0%,
+    49% {
+        background: green;
+    }
+
+    50%,
+    100% {
+        background: seagreen;
+    }
+}
+
+#status {
+    padding: 10%;
+}
+
+#novoJogo {
+    background: black;
+    color: white;
+    margin: auto auto;
+    cursor: pointer;
+}
+
+.oculto {
+    display: none;
+}
